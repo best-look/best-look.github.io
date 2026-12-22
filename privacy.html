@@ -41,8 +41,8 @@
   <li><strong>What:</strong> the face photos you choose to scan, and the analysis created from them.</li>
   <li><strong>When:</strong> only after you tap &ldquo;Agree and continue&rdquo; on the in-app AI consent screen. Nothing is sent before that.</li>
   <li><strong>Why:</strong> only to score your face, write your beauty advice and show your progress. Never for advertising, never to identify you, never sold, never used to train AI.</li>
-  <li><strong>Who receives it:</strong> Google Firebase (storage), Groq and OpenAI (AI analysis). Nobody else.</li>
-  <li><strong>How long:</strong> in your account until you delete it. Groq and OpenAI keep it for at most 30 days.</li>
+  <li><strong>Who receives it:</strong> Google Firebase (storage), Anthropic and OpenAI (AI analysis). Nobody else.</li>
+  <li><strong>How long:</strong> in your account until you delete it. Anthropic and OpenAI keep it for at most 30 days.</li>
   <li><strong>How to delete it or take back consent:</strong> delete a photo in the Gallery, delete your account to erase all of them, turn off <em>Settings &rarr; AI photo analysis</em>, or email us.</li>
 </ul>
 </div>
@@ -106,10 +106,10 @@
     <td>Until you delete the photo or your account</td>
   </tr>
   <tr>
-    <td>Groq, Inc. (United States)</td>
+    <td>Anthropic, PBC (United States)</td>
     <td>Your face photo</td>
     <td>Scores your face and writes the analysis</td>
-    <td>Not retained by default. Logs are kept for up to 30 days, only to troubleshoot or investigate abuse, unless the law requires longer</td>
+    <td>Deleted automatically within 30 days of receipt, unless the law requires longer or it is needed to enforce Anthropic&rsquo;s usage policy</td>
   </tr>
   <tr>
     <td>OpenAI, L.L.C. (United States)</td>
@@ -122,23 +122,23 @@
 <p>Our own server stores the face analysis and a link to each photo in our database, which is hosted by Railway. We do not share face data with anyone else, except when the law requires us to (for example, a valid court order).</p>
 
 <h3>2.5 Protection by third parties</h3>
-<p>Every third party that receives face data from us is bound by its written agreement with us (its services agreement and data processing terms) to process the data only to provide its service to us, to keep it confidential and secure, and not to use it to train its models. Groq and OpenAI encrypt data in transit and at rest and are independently audited to SOC 2 Type II. We share face data only with third parties that provide the same or equal protection of face data as stated in this Privacy Policy.</p>
+<p>Every third party that receives face data from us is bound by its written agreement with us (its services agreement and data processing terms) to process the data only to provide its service to us, to keep it confidential and secure, and not to use it to train its models. Anthropic and OpenAI encrypt data in transit and at rest and are independently audited to SOC 2 Type II. We share face data only with third parties that provide the same or equal protection of face data as stated in this Privacy Policy.</p>
 
 <h3>2.6 How long we keep face data</h3>
-<p>Your photos and their analyses stay in your account, so that you can follow your progress, until you delete them or delete your account. They are not deleted automatically after a fixed period. What Groq and OpenAI receive is kept by them only as described in the table above.</p>
+<p>Your photos and their analyses stay in your account, so that you can follow your progress, until you delete them or delete your account. They are not deleted automatically after a fixed period. What Anthropic and OpenAI receive is kept by them only as described in the table above.</p>
 
 <h3>2.7 Deleting face data and taking back consent</h3>
 <ul>
-  <li><strong>Take back your consent:</strong> go to <em>Settings &rarr; AI photo analysis</em> and turn it off. From then on nothing is sent to Groq or OpenAI, and the app asks you again before any future scan.</li>
+  <li><strong>Take back your consent:</strong> go to <em>Settings &rarr; AI photo analysis</em> and turn it off. From then on nothing is sent to Anthropic or OpenAI, and the app asks you again before any future scan.</li>
   <li><strong>Delete one photo:</strong> open the Gallery and delete the photo. The photo and its analysis are removed from our database and storage immediately.</li>
   <li><strong>Delete all of your face data:</strong> go to <em>Settings &rarr; Delete account</em>. All of your photos, their analyses and your profile photo are permanently deleted.</li>
   <li><strong>Ask us:</strong> email <a href="mailto:hungf.hp@gmail.com">hungf.hp@gmail.com</a> from the app&rsquo;s Support option and we will delete your face data within 30 days.</li>
 </ul>
-<p>Copies that Groq or OpenAI hold are deleted on their own schedule, within the periods shown in the table above.</p>
+<p>Copies that Anthropic or OpenAI hold are deleted on their own schedule, within the periods shown in the table above.</p>
 
 <h2 id="ai">3. Third-party AI services</h2>
-<p>BestLook&rsquo;s analysis and advice are produced by two third-party AI services, Groq and OpenAI. Before anything is sent to them, the app shows a consent screen that lists the data that will be sent (your face photo, your beauty profile answers and your AI Coach messages), names both companies, and explains what they may do with it. Nothing is sent unless you tap &ldquo;Agree and continue&rdquo;. You can take back your consent at any time in <em>Settings &rarr; AI photo analysis</em>.</p>
-<p>Under their API terms, neither service may use the data we send to train its models. Their own policies explain how they handle data: <a href="https://console.groq.com/docs/your-data">Groq</a>, <a href="https://openai.com/enterprise-privacy/">OpenAI</a>.</p>
+<p>BestLook&rsquo;s analysis and advice are produced by two third-party AI services, Anthropic and OpenAI. Before anything is sent to them, the app shows a consent screen that lists the data that will be sent (your face photo, your beauty profile answers and your AI Coach messages), names both companies, and explains what they may do with it. Nothing is sent unless you tap &ldquo;Agree and continue&rdquo;. You can take back your consent at any time in <em>Settings &rarr; AI photo analysis</em>.</p>
+<p>Under their API terms, neither service may use the data we send to train its models. Their own policies explain how they handle data: <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">Anthropic</a>, <a href="https://openai.com/enterprise-privacy/">OpenAI</a>.</p>
 
 <h2>4. How we use other information</h2>
 <ul>
@@ -161,7 +161,7 @@
   <tr><td>Apple App Store, Google Play</td><td>Payments and app distribution</td></tr>
   <tr><td>Railway</td><td>Hosting for our server and database</td></tr>
   <tr><td>Cloudflare</td><td>Network security and delivery for our server</td></tr>
-  <tr><td>Groq, OpenAI</td><td>AI analysis (see sections 2 and 3)</td></tr>
+  <tr><td>Anthropic, OpenAI</td><td>AI analysis (see sections 2 and 3)</td></tr>
 </table>
 </div>
 <p>We do not sell your personal information.</p>
@@ -181,7 +181,7 @@
 <p>Data travels over encrypted connections (HTTPS). Photos are stored at private, unguessable addresses, and our database is accessible only to our server. No method of storage or transmission is completely secure, but we work to protect your information and limit who can access it.</p>
 
 <h2>9. International transfers</h2>
-<p>Our service providers, including Groq and OpenAI, process data in the United States and in other countries where they operate. Wherever your data is processed, it is protected as described in this policy.</p>
+<p>Our service providers, including Anthropic and OpenAI, process data in the United States and in other countries where they operate. Wherever your data is processed, it is protected as described in this policy.</p>
 
 <h2>10. Children</h2>
 <p>BestLook is not intended for children under 13, and we do not knowingly collect information from them. If you believe a child has provided us with information, contact us and we will delete it.</p>
